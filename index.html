@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ImagineArt Credit Health Tracker — Prototype</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <div class="logo-dot">✦</div>
+      ImagineArt
+    </div>
+    <span class="prototype-badge">Prototype</span>
+  </header>
+
+  <div class="scenario-picker" role="group" aria-label="User scenarios">
+    <button class="scenario-btn active" data-scenario="healthy">Healthy user</button>
+    <button class="scenario-btn" data-scenario="warning">30% remaining</button>
+    <button class="scenario-btn" data-scenario="critical">5% remaining</button>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="user-info">
+        <h2 id="user-name"></h2>
+        <span class="plan-badge" id="plan-badge"></span>
+      </div>
+      <div class="cycle-label">June 2026 cycle</div>
+    </div>
+
+    <div class="balance-row">
+      <span class="balance-num" id="balance-num"></span>
+      <span class="balance-sep">/</span>
+      <span class="allotment-num" id="allotment-num"></span>
+      <span class="balance-unit">credits</span>
+    </div>
+
+    <div class="used-pct" id="used-pct"></div>
+
+    <div class="progress-track">
+      <div class="progress-fill" id="progress-bar"></div>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="stat-label">Avg. burn rate</div>
+        <div class="stat-value" id="burn-rate"></div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Days until cycle ends</div>
+        <div class="stat-value" id="expiry-days"></div>
+      </div>
+    </div>
+
+    <div class="projection-box" id="projection-box">
+      <span id="projection"></span>
+    </div>
+  </div>
+
+  <div class="upgrade-cta" id="upgrade-cta" style="display:none;">
+    <div class="cta-text">
+      <h3>Running low — upgrade before you hit the wall</h3>
+      <p>Upgrade now to keep creating without interruption. Your current credits carry over.</p>
+    </div>
+    <button class="cta-btn">Upgrade Plan</button>
+  </div>
+
+  <div class="chart-card">
+    <div class="chart-title">7-day usage history</div>
+    <canvas id="burn-chart"></canvas>
+  </div>
+
+  <p class="prototype-note">
+    This is a UX prototype — not affiliated with or endorsed by Vyro.ai / ImagineArt.<br />
+    Built by <a href="https://github.com/muhammadosamasohail" target="_blank" rel="noopener">Muhammad Osama Sohail</a>
+    to explore a product intervention for credit transparency.
+    <a href="https://github.com/muhammadosamasohail/imagineart-credit-health#readme" target="_blank" rel="noopener">Read the PM brief →</a>
+  </p>
+
+  <script src="mock-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
